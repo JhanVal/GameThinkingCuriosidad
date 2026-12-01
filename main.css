@@ -6,26 +6,26 @@ body{margin:0;background:#050816;color:#fff;font-family:Segoe UI,sans-serif;over
 
 #bg,#particles{position:fixed;inset:0;z-index:0}
 
-.center-screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.center-screen{min-height:50vh;display:flex;align-items:center;justify-content:center;padding:20px}
 
 .center{text-align:center}
 
 .panel{position:relative;z-index:2;max-width:900px;width:min(92vw,900px);padding:24px;background:rgba(8,12,40,.86);border:3px solid #0ff;border-radius:20px;box-shadow:0 0 40px #00e5ff55}
 
-.brain{width:min(55vw,280px);height:min(55vw,280px);margin:15px auto;border-radius:50%;background:radial-gradient(circle,#ff00ff,#00ffff,#081020);animation:pulse 2s infinite}
+.brain{width:min(35vw,120px);height:min(35vw,120px);margin:15px auto;border-radius:50%;background:radial-gradient(circle,#ff00ff,#00ffff,#081020);animation:pulse 2s infinite}
 
 textarea{
     width:90%;
-    height:180px;
+    height:100px;
     background:#091126;color:#fff;
     border:1px solid #0ff;
     border-radius:8px;
     padding:20px;}
     
 
-.gamewrap{display:flex;justify-content:center;align-items:center;height:100vh;padding:10px}
+.gamewrap{display:flex;justify-content:center;align-items:center;height:80vh;padding:10px; margin-top: 15px;}
 
-.frame{padding:12px;border: 3px solid #0ff;box-shadow:0 0 30px #0ff,0 0 60px #f0f;background:#081020;text-align:center}
+.frame{padding:12px;border: 3px solid rgb(255, 255, 255);box-shadow:0 0 30px #0ff,0 0 60px #f0f;background:#081020;text-align:center;}
 
 .game-title{color:#ff5cf4}
 
