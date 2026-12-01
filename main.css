@@ -1,0 +1,79 @@
+* {
+    font-size: 1.1rem;
+}
+
+body{margin:0;background:#050816;color:#fff;font-family:Segoe UI,sans-serif;overflow-x:hidden}
+
+#bg,#particles{position:fixed;inset:0;z-index:0}
+
+.center-screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+
+.center{text-align:center}
+
+.panel{position:relative;z-index:2;max-width:900px;width:min(92vw,900px);padding:24px;background:rgba(8,12,40,.86);border:3px solid #0ff;border-radius:20px;box-shadow:0 0 40px #00e5ff55}
+
+.brain{width:min(55vw,280px);height:min(55vw,280px);margin:15px auto;border-radius:50%;background:radial-gradient(circle,#ff00ff,#00ffff,#081020);animation:pulse 2s infinite}
+
+textarea{
+    width:90%;
+    height:180px;
+    background:#091126;color:#fff;
+    border:1px solid #0ff;
+    border-radius:8px;
+    padding:20px;}
+    
+
+.gamewrap{display:flex;justify-content:center;align-items:center;height:100vh;padding:10px}
+
+.frame{padding:12px;border: 3px solid #0ff;box-shadow:0 0 30px #0ff,0 0 60px #f0f;background:#081020;text-align:center}
+
+.game-title{color:#ff5cf4}
+
+.hud{font-size:22px;margin-bottom:8px}
+
+#game{width:min(95vw,900px);height:auto;background:#050816}button{padding:12px 18px;background:rgb(255, 0, 170);color:#fff;border:none;border-radius:10px;margin-top:10px}
+
+.cards{
+    display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+.card{
+    width:180px;height:120px;border:2px solid #0ff;display:flex;align-items:center;justify-content:center;cursor:pointer; border-radius: 10px;}
+
+    .oracle-msg{margin-top:24px;padding:20px;border:2px solid #ff5cf4;background:#170a28;font-size:1.35rem;font-weight:700;box-shadow:0 0 20px #ff5cf4}@keyframes pulse{50%{transform:scale(1.08)}}
+
+.musicBtn{
+
+    position:fixed;
+
+    top:12px;
+    right:12px;
+
+    z-index:9999;
+
+    padding:10px 14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#081020;
+
+    color:white;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 0 10px #00ffff,
+        0 0 20px #00ffff;
+
+    transition:.3s;
+}
+
+.musicBtn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+        0 0 20px #00ffff,
+        0 0 40px #00ffff;
+}
